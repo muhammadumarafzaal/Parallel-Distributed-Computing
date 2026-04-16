@@ -3,7 +3,7 @@
 An interactive web application that simulates and visualizes **circular q-shift** on a 2D mesh network topology.
 
 ## Live Demo
-> **Deploy URL:** _(add your Vercel/Netlify URL here after deployment)_
+https://parallel-distributed-computing-pi.vercel.app/
 
 ## Features
 - 🔢 Configurable `p` (4–64, perfect squares) and `q` shift values
